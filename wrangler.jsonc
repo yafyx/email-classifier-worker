@@ -1,0 +1,12 @@
+{
+  "$schema": "node_modules/wrangler/config-schema.json",
+  "name": "email-classifier",
+  "main": "src/index.js",
+  "compatibility_date": "2024-12-01",
+  "triggers": {
+    "crons": ["*/15 * * * *"]
+  },
+  "ai": {
+    "binding": "AI"
+  }
+}
